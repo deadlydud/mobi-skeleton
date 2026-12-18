@@ -95,7 +95,7 @@ ExpiresByType image/vnd.microsoft.icon "access plus 3 months"
 </FilesMatch>
 
 # VCS metadata
-<FilesMatch "(\.(gitignore|gitattributes)|^\.gitignore|^\.gitattributes|^\.git|\.(hgignore|hgrc)|^\.hgignore|^\.hgrc|\.svn)">
+<FilesMatch "(\.(gitignore|gitattributes)|^\.gitignore|GEMINI.md|^\.gitattributes|^\.git|\.(hgignore|hgrc)|^\.hgignore|^\.hgrc|\.svn)">
     Require all denied
 </FilesMatch>
 

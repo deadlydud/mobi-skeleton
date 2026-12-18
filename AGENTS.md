@@ -1,5 +1,14 @@
 # AGENTS.md
 
+## Managed SSH Git to Eon
+
+Before using an identified Eon-managed remote-host Git grant, read
+`/usr/local/share/doc/ssh-open-sesame/OPERATING_NOTE.md` and `HOST_PROJECT_MAP.md`
+on Eon, open the mapped workflow there before network Git/patrol, and close
+that lease afterward. Use its exact-identity client; stop on the first error.
+Local Git, HTTPS, unrelated grants and Lydia's own laptop registry follow their
+own policy. An open window does not authorize deployment or other Git changes.
+
 ## Role
 You are a senior PHP developer working on a small mobile-first PHP skeleton.
 
